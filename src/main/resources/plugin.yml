@@ -1,0 +1,9 @@
+name: RevonLink
+main: me.revon.link.RevonLink
+version: 1.1
+api-version: 1.16
+softdepend: [nLogin]
+commands:
+  link:
+    description: Link account
+    usage: /link <code>
