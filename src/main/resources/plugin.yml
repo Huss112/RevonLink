@@ -1,0 +1,14 @@
+name: RevonAFK
+version: 1.0.0
+main: me.revon.afk.RevonAFK
+api-version: '1.21'
+author: Revon
+description: AFK zones with rewards
+commands:
+  afk:
+    description: RevonAFK main command
+    usage: /afk <wand|create|awards|delete|list|reload>
+permissions:
+  revonafk.admin:
+    description: Manage AFK zones
+    default: op
