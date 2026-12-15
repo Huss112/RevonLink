@@ -1,0 +1,36 @@
+url: "http://127.0.0.1:3000"
+key: "change-me"
+cooldown-seconds: 3
+capture-output: true
+capture-wait-ticks: 20
+verify-tries: 4
+verify-unregister: true
+workers: 2
+commands:
+  unregister: "nlogin unregister %name%"
+  rank: "lp user %name% parent set %rank%"
+  temp: "lp user %name% parent addtemp %rank% %time%"
+  clear: "lp user %name% clear"
+  ban: "ban %name% %reason%"
+  tempban: "tempban %name% %time% %reason%"
+  ipban: "ipban %name% %reason%"
+  tempipban: "tempipban %name% %time% %reason%"
+  mute: "mute %name% %reason%"
+  tempmute: "tempmute %name% %time% %reason%"
+  unban: "unban %name% %reason%"
+  unmute: "unmute %name% %reason%"
+fail-words: ["not found", "unknown", "already", "invalid", "usage", "no permission", "cannot", "can't", "error", "failed", "does not exist", "never played", "never joined", "not online", "not banned", "not muted", "no such", "exempt"]
+autologin:
+  enabled: true
+  days: 30
+  delay-ticks: 10
+  login-commands: [login, l, log, register, reg]
+  login-window-seconds: 30
+  reset-commands: [changepassword, changepass, cp, nlogin]
+messages:
+  usage: "&fالاستخدام: /link <الكود>"
+  cooldown: "&cانتظر قليلا قبل المحاولة مرة أخرى"
+  offline: "&cالخدمة غير متاحة حاليا"
+  success: "&aتم ربط حسابك بنجاح، تفقد رسائلك الخاصة في ديسكورد"
+  dm-failed: "&eتم الربط لكن تعذر إرسال الرسالة الخاصة، استخدم الأمر /my link في ديسكورد لعرض الكود"
+  autologin: "&aتم تسجيل دخولك تلقائيا من جهازك المحفوظ"
