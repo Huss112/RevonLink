@@ -1,0 +1,59 @@
+name: RevonCore
+version: 1.0.0
+main: com.revon.core.Main
+api-version: '1.21'
+authors: [RevonMC]
+commands:
+  ta:
+    permission: revoncore.admin
+  keyall:
+    permission: revoncore.admin
+  anticmd:
+    permission: revoncore.admin
+  diacord:
+    aliases: [dis]
+  report:
+    aliases: [rpt]
+  warps: {}
+  revoncore:
+    aliases: [rcore]
+    permission: revoncore.admin
+  spawn: {}
+  afk: {}
+  crate: {}
+  shop: {}
+  mediaa: {}
+  revon: {}
+  revonplus: {}
+  revondplus: {}
+  setspawn:
+    permission: revoncore.admin
+  setafk:
+    permission: revoncore.admin
+  setcrate:
+    permission: revoncore.admin
+  setshop:
+    permission: revoncore.admin
+  setmediaa:
+    permission: revoncore.admin
+  setrevon:
+    permission: revoncore.admin
+  setrevonplus:
+    permission: revoncore.admin
+  setrevondplus:
+    permission: revoncore.admin
+permissions:
+  revoncore.admin:
+    default: op
+  revoncore.staff:
+    default: op
+  cmd.revon:
+    default: false
+  warp.media:
+    default: false
+  warp.revon:
+    default: false
+  warp.revonplus:
+    default: false
+  warp.revondplus:
+    default: false
