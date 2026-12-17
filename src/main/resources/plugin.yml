@@ -1,0 +1,17 @@
+name: RevonCountry
+main: dev.revon.country.RevonCountry
+version: 1.1
+api-version: '1.20'
+softdepend: [PlaceholderAPI]
+commands:
+  revoncountry:
+    description: RevonCountry admin command
+    usage: /revoncountry <check|set|reset|stats|reload|update>
+    permission: revoncountry.admin
+    aliases: [rcountry]
+permissions:
+  revoncountry.admin:
+    default: op
+  revoncountry.notify:
+    description: Receive alerts when a player connects from a different country than their locked one
+    default: op

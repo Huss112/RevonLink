@@ -68,7 +68,7 @@ def main():
         "pack": {
             "pack_format": 22,
             "supported_formats": {"min_inclusive": 15, "max_inclusive": 99},
-            "description": "RevonCountry flags",
+            "description": "",
         }
     }).encode()
     files["assets/minecraft/font/default.json"] = json.dumps({"providers": providers}).encode()
