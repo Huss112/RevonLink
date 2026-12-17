@@ -1,0 +1,30 @@
+# Placeholders for TAB / scoreboards / chat plugins:
+#   %revoncountry_flag%     flag (image glyph, or [IQ] text if no glyph)
+#   %revoncountry_code%     IQ
+#   %revoncountry_country%  Iraq
+
+# Shown when a flag image exists ({glyph} = the flag character)
+flag-format: "&f{glyph}&r"
+# Shown when there is no flag image ({code} = IQ, {name} = Iraq)
+text-format: "&7[&f{code}&7]"
+use-glyphs: true
+
+# Shown while the country is unknown
+unknown-text: ""
+
+# LAN / local addresses (127.0.0.1, 192.168.x.x) cannot be located.
+# Put a country code (e.g. "IQ") to show anyway, or leave empty for nothing.
+local-fallback: ""
+
+# Set the tab-list name directly (only if you do NOT use the TAB plugin)
+tab-list:
+  enabled: false
+  format: "{flag} {player}"
+
+# Flag images. The GitHub build publishes the pack; OWNER/REPO is filled in automatically.
+resource-pack:
+  enabled: true
+  url: "https://github.com/OWNER/REPO/releases/download/latest/RevonCountry-Pack.zip"
+  sha1-url: "https://github.com/OWNER/REPO/releases/download/latest/RevonCountry-Pack.sha1"
+  force: false
+  prompt: "&6RevonCountry &7- country flags"
