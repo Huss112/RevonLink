@@ -1,0 +1,89 @@
+name: RevonCore
+version: 1.0.0
+main: com.revon.core.Main
+api-version: '1.21'
+softdepend: [WorldGuard, WorldEdit, CataMines]
+authors: [RevonMC]
+commands:
+  ta:
+    permission: revoncore.admin
+  keyall:
+    permission: revoncore.admin
+  anticmd:
+    permission: revoncore.admin
+  diacord:
+    aliases: [dis, discord]
+  report:
+    aliases: [rpt]
+  warps: {}
+  combat:
+    permission: revoncore.admin
+  setss:
+    permission: revoncore.admin
+  ss:
+    permission: revoncore.admin
+  unss:
+    permission: revoncore.admin
+  clearlag:
+    aliases: [clearlga]
+    permission: revoncore.admin
+  ren:
+    permission: revoncore.loot
+  nv:
+    permission: revoncore.nv
+  antispam:
+    permission: revoncore.admin
+  clearchat:
+    permission: revoncore.admin
+  revoncore:
+    aliases: [rcore]
+    permission: revoncore.admin
+  spawn: {}
+  afk: {}
+  crate: {}
+  shop: {}
+  mediaa: {}
+  revon: {}
+  revonplus: {}
+  revondplus: {}
+  setspawn:
+    permission: revoncore.admin
+  setafk:
+    permission: revoncore.admin
+  setcrate:
+    permission: revoncore.admin
+  setshop:
+    permission: revoncore.admin
+  setmediaa:
+    permission: revoncore.admin
+  setrevon:
+    permission: revoncore.admin
+  setrevonplus:
+    permission: revoncore.admin
+  setrevondplus:
+    permission: revoncore.admin
+permissions:
+  revoncore.admin:
+    default: op
+  revoncore.staff:
+    default: op
+  revoncore.loot:
+    default: op
+  revoncore.loot.take:
+    default: op
+  revoncore.loot.tp:
+    default: op
+  revoncore.nv:
+    default: true
+  revoncore.antispam.bypass:
+    default: op
+  cmd.revon:
+    default: false
+  warp.media:
+    default: false
+  warp.revon:
+    default: false
+  warp.revonplus:
+    default: false
+  warp.revondplus:
+    default: false
