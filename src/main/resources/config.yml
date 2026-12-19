@@ -1,0 +1,198 @@
+smallcaps: true
+prefix: "&6&lRevonMC &8» &7"
+cancel-on-move: true
+join: "&8[&a+&8] &7join &6%name%"
+quit: "&8[&c-&8] &7exit &6%name%"
+spawn:
+  on-join: true
+  on-respawn: true
+pick:
+  creative: true
+  mobs: false
+  allow-regions: []
+tp:
+  title: "&6&lRevonMC"
+  sub: "&fTeleport &6%t%s"
+ta:
+  name: "&6&lRevonMC"
+  color: "&f"
+  stay-ms: 3000
+  chat: "&6&lRevonMC &8» &f%text%"
+dis:
+  url: "https://discord.gg/RevonMC"
+  click-line: 3
+  lines:
+    - "&9✦———————————————✦"
+    - "&6&lDiscord Revon MC"
+    - "&9✧———————————————✧"
+    - "&b&nClick Join Server Dis"
+    - "&9✦———————————————✦"
+keyall:
+  time: 5
+  cmd: "phoenixc giveKeyAll %k% %n%"
+  keys: ["A", "C", "l", "M", "R"]
+  title: "&6&lKeyAll"
+  sub: "&7time: &f%t%s"
+  done: "&6&lKeyAll &a&lDone"
+anticmd:
+  cmds: ["kill", "/cut", "/air", "pl", "plugins", "plugin"]
+  users: ["QassemX", "HUMANexe"]
+antispam:
+  delay: 3
+  repeat: 2
+combat:
+  time: 15
+  bar: "&6ComBat &8¦ &f%t%s"
+  end-bar: "&aComBat &8¦ &fEnded"
+  allowed-cmds: []
+death:
+  pvp: "&c%name1% &7was killed by &a%name2% &7using %using%"
+  logout: "&c%name% &7left in combat"
+warps:
+  spawn:
+    delay: 5
+    perm: ""
+  afk:
+    delay: 5
+    perm: ""
+  crate:
+    delay: 5
+    perm: ""
+  shop:
+    delay: 5
+    perm: ""
+  mediaa:
+    delay: 0
+    perm: "warp.media"
+  revon:
+    delay: 0
+    perm: "warp.revon"
+  revonplus:
+    delay: 0
+    perm: "warp.revonplus"
+  revondplus:
+    delay: 0
+    perm: "warp.revondplus"
+gui:
+  title:
+    main: "&6Revon Warps"
+    warps: "&6Warps HUB"
+    ranks: "&6Ranks Warp"
+  slots:
+    hub: 12
+    ranks: 16
+    back: 23
+    spawn: 11
+    afk: 13
+    crate: 15
+    shop: 17
+    mediaa: 11
+    revon: 13
+    revonplus: 15
+    revondplus: 17
+  names:
+    hub: "&6Warps HUB"
+    ranks: "&6Ranks Warp"
+    back: "&cBack"
+    spawn: "&aSpawn"
+    afk: "&bAFK"
+    crate: "&dCrate"
+    shop: "&eShop"
+    mediaa: "&cMedia"
+    revon: "&bRevon"
+    revonplus: "&6Revon+"
+    revondplus: "&dRevon++"
+loot:
+  record-join: true
+  title:
+    heads: "&6Loot &8» &fPlayers"
+    list: "&6Loot &8» &f%name%"
+    entry: "&6Loot &8» &f%date%"
+report:
+  webhook: "https://discord.com/api/webhooks/1582832061079756852/J7XbIiIvMUElGDBZHnFzpP44H6bLxieGAumJDlPKUf1B0bHJwqiXQr06fiomgraYKys_"
+  require-known: true
+  cooldown: 60
+  text: |-
+    ابلاغ - Report
+    صاحب الشكوى: %a%
+    الشخص الذي تم شكوى عليه: %t%
+    يرجى على الاداريين مراقبه الاعب وتأكد هل هو هاك او لا
+status:
+  - "&6RevonCore &8¦ &7Status"
+  - "&7RAM: &f%used%&7/&f%max% MB &8| &7TPS: &f%tps%"
+  - "&7Players: &f%players% &8| &7Ground items: &f%items%"
+  - "&7Combat: &f%combat% &8| &7SS: &f%ss% &8| &7Next ClearLag: &f%lag%s"
+ss:
+  time: 300
+  title: "&6&lRevonSS"
+  sub: "&fDiscord: &6RevonMC"
+  bar: "&fTime: &6%t%"
+  kick: "kick %name% اذهب الى ديسكورد"
+temp:
+  enabled: true
+  seconds: 60
+  worlds: []
+clearlag:
+  interval: 120
+  warn: 5
+  bar: "&6ClearLag &8¦ &f%t%s"
+msg:
+  noperm: "&cYou do not have permission."
+  notset: "&cThis location is not set."
+  set: "&aLocation &f%n% &aset."
+  incombat: "&cYou cannot do this while in combat."
+  cancelled: "&cTeleport cancelled."
+  combat-start: "&cYou are in combat. Do not log out."
+  combat-end: "&aYou are no longer in combat."
+  blocked: "&cYou cannot use this command."
+  console-only: "&cThis command can only be used from the console."
+  usage-ta: "&cUsage: /ta <text>"
+  usage-keyall: "&cUsage: /keyall <A|C|l|M|R> [number]"
+  usage-anti: "&cUsage: /anticmd <on|off|add|remove|list|user>"
+  usage-antispam: "&cUsage: /antispam <on|off>"
+  usage-clear: "&cUsage: /clearchat [auton|autoff]"
+  usage-ren: "&cUsage: /irt loot [player]"
+  busy: "&cA KeyAll is already running."
+  anti-on: "&aAnticmd enabled."
+  anti-off: "&cAnticmd disabled."
+  antispam-on: "&aAntispam enabled."
+  antispam-off: "&cAntispam disabled."
+  spam-wait: "&cWait %s% seconds before sending another message."
+  spam-repeat: "&cDo not repeat the same message."
+  chat-cleared: "&7Chat cleared by &6%name%"
+  clear-on: "&aAuto clear enabled, every hour."
+  clear-off: "&cAuto clear disabled."
+  nv-on: "&aNight vision enabled."
+  nv-off: "&cNight vision disabled."
+  reloaded: "&aConfig reloaded."
+  loot-notfound: "&cPlayer not found."
+  loot-offline: "&cPlayer is offline."
+  loot-done: "&cThis loot was already returned."
+  loot-restored: "&aLoot returned to &f%name%&a."
+  loot-got: "&aYour items were returned."
+  loot-taken: "&aItem copied."
+  report-sent: "&aYour report has been sent to the staff."
+  report-usage: "&cUsage: /report <player>"
+  report-self: "&cYou cannot report yourself."
+  report-cd: "&cWait %s% seconds before sending another report."
+  report-unknown: "&cPlayer not found."
+  report-staff: "&6[Report] &f%a% &7reported &f%t%"
+  report-off: "&cReports are not configured."
+  usage-lag: "&cUsage: /clearlag <check|now>"
+  lag-warn: "&cGround items will be cleared in &f%t% &cseconds."
+  lag-done: "&aCleared &f%n% &aitems from the ground."
+  lag-check: "&7Next clear in &f%t%s &8| &7Items on ground: &f%n%"
+  loot-noloc: "&cDeath location is not saved."
+  usage-ss: "&cUsage: /ss <player>"
+  ss-offline: "&cPlayer is not online."
+  ss-self: "&cYou cannot screenshare yourself."
+  ss-busy: "&cThis player is already in a screenshare."
+  ss-start: "&aScreenshare started with &f%name%&a."
+  ss-ended: "&aScreenshare ended."
+  ss-none: "&cNo active screenshare."
+  ss-left: "&c%name% left during the screenshare."
+  usage-combat: "&cUsage: /combat <test|end>"
+  combat-test: "&aCombat test started. Use /combat end to stop it. No penalty if you leave."
+  combat-test-end: "&aCombat test ended."
+  bypass-on: "&aBypass enabled. Your blocks will stay."
+  bypass-off: "&cBypass disabled. Your blocks will disappear after 60 seconds."
