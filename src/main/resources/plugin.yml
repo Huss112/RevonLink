@@ -1,0 +1,12 @@
+name: cxEmoji
+version: '1.4'
+main: me.cairoxxx.cxemoji.CxEmoji
+api-version: '1.21'
+author: Cairoxxx
+website: https://discord.gg/WXQZPj2zmH
+commands:
+  emoji:
+    usage: /emoji [reload]
+permissions:
+  cxemoji.reload:
+    default: op
